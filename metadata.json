@@ -1,0 +1,6 @@
+{
+  "name": "Ateliê Vivo",
+  "description": "Comunidade interativa para artistas visuais com ateliê digital, galeria viva, mentorias com IA, desafios, colaboração em tempo real, histórias visuais, AR e mercado criativo.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
